@@ -1,9 +1,10 @@
 {
   "schema": 3,
   "platforms": {
-    "zv902": "1.0.1600"
+    "zv902": "1.0.1600",
+    "zv300": "1.0.900"
   },
-  "sdk": "^1.0.0",
+  "sdk": "^1.6.0",
   "id": "osd_fonts",
   "name": "OSD Fonts",
   "version": "0.5.0",

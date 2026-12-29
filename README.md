@@ -175,10 +175,15 @@ python3 mods/osd_fonts/gen_ofa.py --ttf device/lib/ui/font/AtkinsonHyperlegible-
 ./tg config osd_fonts goggles_font=inav|atkinson|dji     # reloads the UI
 ```
 
-Validated on the goggles (fw 01.00.1600) with the bundled atlases, before this part and the
+Validated on Goggles 3 (fw 01.00.1600) with the bundled atlases, before this part and the
 overlay's shared one library: the OSD readouts draw in the chosen typeface with DJI's spacing,
 DJI's icons and every other UI font unchanged, and `dji` serves nothing. Upload from the app is
 host-tested; it and both parts active in one UI are not yet validated on the goggles.
+
+Goggles N3 (`zv300`, fw `01.00.0900`): all Embedded Wizard hooks resolve symbols through `tg_sym.h`
+(SDK 1.6.0) so they reach `libew_gls.so` across its `RTLD_LOCAL` load. Validated on Goggles N3
+hardware (fw `01.00.0900`) for both the goggles' OSD typeface and Betaflight overlay font switching
+via the goggles UI; the INAV canvas and app uploads are not yet validated on N3 hardware.
 
 Sources, commits and licences of the bundled art: [FONTS.md](FONTS.md). The bundle installs
 that file and the licence texts next to the assets.
